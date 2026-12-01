@@ -1038,8 +1038,26 @@
     "max": 1
   },
   {
+    "substance": "Fluazifop",
+    "chent": "Fluazifop",
+    "min": 1,
+    "max": 1
+  },
+  {
+    "substance": "Fluazifop-P",
+    "chent": "Fluazifop-P",
+    "min": 1,
+    "max": 1
+  },
+  {
     "substance": "Fluazifop-P-butyl",
     "chent": "Fluazifop-P-butyl",
+    "min": 1,
+    "max": 1
+  },
+  {
+    "substance": "Fluazifop-butyl",
+    "chent": "Fluazifop-butyl",
     "min": 1,
     "max": 1
   },
@@ -1220,6 +1238,12 @@
   {
     "substance": "Halosulfuron-methyl",
     "chent": "Halosulfuron-methyl",
+    "min": 1,
+    "max": 1
+  },
+  {
+    "substance": "Haloxyfop-P",
+    "chent": "Haloxyfop-P",
     "min": 1,
     "max": 1
   },
@@ -1982,6 +2006,12 @@
   {
     "substance": "Sodium 5-nitroguaiacolate",
     "chent": "Sodium 5-nitroguaiacolate",
+    "min": 1,
+    "max": 1
+  },
+  {
+    "substance": "Sodium bicarbonate",
+    "chent": "Sodium bicarbonate",
     "min": 1,
     "max": 1
   },

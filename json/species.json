@@ -1215,6 +1215,15 @@
     "salt_water_species": false
   },
   {
+    "species": "Macromia magnifica",
+    "group": "Fish",
+    "derappp_species": "Macromia magnifica",
+    "ott_id": 815379,
+    "is_synonym": false,
+    "flags": "",
+    "salt_water_species": false
+  },
+  {
     "species": "Menidia beryllina",
     "group": "Fish",
     "derappp_species": "Menidia beryllina",
@@ -1426,6 +1435,15 @@
     "group": "Fish",
     "derappp_species": "Oncorhynchus mykiss (species in domain Eukaryota)",
     "ott_id": 165368,
+    "is_synonym": false,
+    "flags": "",
+    "salt_water_species": false
+  },
+  {
+    "species": "Orconectes virilis",
+    "group": "Fish",
+    "derappp_species": "Orconectes virilis",
+    "ott_id": 876593,
     "is_synonym": false,
     "flags": "",
     "salt_water_species": false

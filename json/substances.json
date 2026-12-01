@@ -920,7 +920,22 @@
     "type": "chent"
   },
   {
+    "substance": "Fluazifop",
+    "n_chents": 1,
+    "type": "chent"
+  },
+  {
+    "substance": "Fluazifop-P",
+    "n_chents": 1,
+    "type": "chent"
+  },
+  {
     "substance": "Fluazifop-P-butyl",
+    "n_chents": 1,
+    "type": "chent"
+  },
+  {
+    "substance": "Fluazifop-butyl",
     "n_chents": 1,
     "type": "chent"
   },
@@ -1076,6 +1091,11 @@
   },
   {
     "substance": "Halosulfuron-methyl",
+    "n_chents": 1,
+    "type": "chent"
+  },
+  {
+    "substance": "Haloxyfop-P",
     "n_chents": 1,
     "type": "chent"
   },
@@ -1771,6 +1791,11 @@
   },
   {
     "substance": "Sodium 5-nitroguaiacolate",
+    "n_chents": 1,
+    "type": "chent"
+  },
+  {
+    "substance": "Sodium bicarbonate",
     "n_chents": 1,
     "type": "chent"
   },

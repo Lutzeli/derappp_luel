@@ -319,6 +319,9 @@
 - Flazasulfuron
 - Flonicamid
 - Florasulam
+- Fluazifop
+- Fluazifop-P
+- Fluazifop-butyl
 - Fluazifop-P-butyl
 - Fluazinam
 - Fludioxonil
@@ -358,6 +361,7 @@
 - Glyphosate
 - Halauxifen-methyl
 - Halosulfuron-methyl
+- Haloxyfop-P
 - Haloxyfop-P-methyl
 - Hexadecanoic acid, potassium salt
 - (9Z)-Hexadec-9-enoic acid, potassium salt:
@@ -538,6 +542,9 @@
 - S-Metolachlor:
     smiles: N([C@H](COC)C)(C(CCl)=O)C1=C(CC)C=CC=C1C
     source: CAS Common Chemistry
+- Sodium bicarbonate:
+    smiles: C(=O)(O)[O-].[Na+]
+    source: PubChem
 - Sodium 5-nitroguaiacolate
 - Sodium 4-nitrophenolate
 - Sodium 2-nitrophenolate

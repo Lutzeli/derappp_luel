@@ -1,7 +1,7 @@
 [
   {
     "sk": "derappp",
-    "reference": "E. Lutz, M. Mathis, and J. Ranke. _derappp: Data for Environmental\nRisk Assessment of Plant Protection Products_. R package version\n0.9.4.9002. 2026. <https://agroscope-ch.github.io/derappp/>.",
+    "reference": "E. Lutz, M. Mathis, and J. Ranke. _derappp: Data for Environmental\nRisk Assessment of Plant Protection Products_. R package version\n0.9.4.9006. 2026. <https://agroscope-ch.github.io/derappp/>.",
     "year": "2026",
     "url": "https://agroscope-ch.github.io/derappp/"
   },
@@ -1149,6 +1149,13 @@
     "file": "10.2903/j.efsa.2010.1897.pdf"
   },
   {
+    "sk": "j.efsa.2014.3931",
+    "reference": "EFSA. _Conclusion on the peer review of the pesticide risk\nassessment of confirmatory data submitted for the active substance\nhaloxyfop-P_. EFSA conclusion. European Food Safety Authority, Dec. 12,\n2014. DOI: doi:10.2903/j.efsa.2014.3931.\n<http://dx.doi.org/10.2903/j.efsa.2014.3931>.",
+    "year": "2014",
+    "url": "http://dx.doi.org/10.2903/j.efsa.2014.3931",
+    "file": "10.2903/j.efsa.2014.3931.pdf"
+  },
+  {
     "sk": "j.efsa.2010.1833",
     "reference": "EFSA. _Conclusion on the peer review of the pesticide risk\nassessment of the active substance dazomet_. EFSA conclusion. European\nFood Safety Authority, Oct. 07, 2010. DOI:\ndoi:10.2903/j.efsa.2010.1833.\n<http://dx.doi.org/10.2903/j.efsa.2010.1833>.",
     "year": "2010",
@@ -2106,6 +2113,20 @@
     "year": "2009",
     "url": "http://dx.doi.org/10.2903/j.efsa.2009.191r",
     "file": "10.2903/j.efsa.2009.191r.pdf"
+  },
+  {
+    "sk": "j.efsa.2018.5407",
+    "reference": "EFSA. _Peer review of the pesticide risk assessment of the active\nsubstance sodium hydrogen carbonate_. EFSA conclusion. European Food\nSafety Authority, Sep. 14, 2018. DOI: doi:10.2903/j.efsa.2018.5407.\n<http://dx.doi.org/10.2903/j.efsa.2018.5407>.",
+    "year": "2018",
+    "url": "http://dx.doi.org/10.2903/j.efsa.2018.5407",
+    "file": "10.2903/j.efsa.2018.5407.pdf"
+  },
+  {
+    "sk": "j.efsa.2018.5407_LoEP",
+    "reference": "EFSA. _Appendix to: Peer review of the pesticide risk assessment of\nthe active substance sodium hydrogen carbonate_. EFSA conclusion.\nEuropean Food Safety Authority, Sep. 14, 2018. DOI:\ndoi:10.2903/j.efsa.2018.5407.\n<https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2018.5407#support-information-section>.",
+    "year": "2018",
+    "url": "https://efsa.onlinelibrary.wiley.com/doi/10.2903/j.efsa.2018.5407#support-information-section",
+    "file": "10.2903/j.efsa.2018.5407_LoEP.pdf"
   },
   {
     "sk": "j.efsa.2018.5252",

@@ -145,4 +145,6 @@ species_in <- tribble(~species, ~group,
   "Oncorhynchus clarkii", "Fish",
   "Crassostrea sp.", "Aquatic invertebrates",
   "Chaoborus obscuripes", "Aquatic invertebrates",
+  "Orconectes virilis", "Fish",
+  "Macromia magnifica", "Fish",
   )

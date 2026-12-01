@@ -1556,12 +1556,41 @@
     "bcpc_activity": "herbicides"
   },
   {
+    "chent": "Fluazifop",
+    "ai": true,
+    "iso": "Fluazifop",
+    "mw": 327.25,
+    "smiles": "CC(C(=O)O)OC1=CC=C(C=C1)OC2=NC=C(C=C2)C(F)(F)F",
+    "pubchem": 91701,
+    "inchikey": "YUVKUEAFAVKILW-UHFFFAOYSA-N",
+    "bcpc_activity": "herbicides"
+  },
+  {
+    "chent": "Fluazifop-P",
+    "ai": true,
+    "iso": "Fluazifop-P",
+    "mw": 327.25,
+    "smiles": "C[C@H](C(=O)O)OC1=CC=C(C=C1)OC2=NC=C(C=C2)C(F)(F)F",
+    "pubchem": 91733,
+    "inchikey": "YUVKUEAFAVKILW-SECBINFHSA-N",
+    "bcpc_activity": "herbicides"
+  },
+  {
     "chent": "Fluazifop-P-butyl",
     "ai": true,
     "mw": 383.4,
     "smiles": "CCCCOC(=O)[C@@H](C)OC1=CC=C(C=C1)OC2=NC=C(C=C2)C(F)(F)F",
     "pubchem": 3033674,
     "inchikey": "VAIZTNZGPYBOGF-CYBMUJFWSA-N",
+    "bcpc_activity": "herbicides"
+  },
+  {
+    "chent": "Fluazifop-butyl",
+    "ai": true,
+    "mw": 383.4,
+    "smiles": "CCCCOC(=O)C(C)OC1=CC=C(C=C1)OC2=NC=C(C=C2)C(F)(F)F",
+    "pubchem": 50897,
+    "inchikey": "VAIZTNZGPYBOGF-UHFFFAOYSA-N",
     "bcpc_activity": "herbicides"
   },
   {
@@ -1850,6 +1879,16 @@
     "smiles": "CN1C(=C(C(=N1)Cl)C(=O)OC)S(=O)(=O)NC(=O)NC2=NC(=CC(=N2)OC)OC",
     "pubchem": 91763,
     "inchikey": "FMGZEUWROYGLAY-UHFFFAOYSA-N",
+    "bcpc_activity": "herbicides"
+  },
+  {
+    "chent": "Haloxyfop-P",
+    "ai": true,
+    "iso": "Haloxyfop-P",
+    "mw": 361.7,
+    "smiles": "C[C@H](C(=O)O)OC1=CC=C(C=C1)OC2=C(C=C(C=N2)C(F)(F)F)Cl",
+    "pubchem": 448979,
+    "inchikey": "GOCUAJYOYBLQRH-MRVPVSSYSA-N",
     "bcpc_activity": "herbicides"
   },
   {
@@ -3045,6 +3084,14 @@
     "smiles": "COC1=C(C=C(C=C1)[N+](=O)[O-])[O-].[Na+]",
     "pubchem": 3017748,
     "inchikey": "KBRKFTKQRMYINW-UHFFFAOYSA-M"
+  },
+  {
+    "chent": "Sodium bicarbonate",
+    "ai": true,
+    "mw": 84.007,
+    "smiles": "C(=O)(O)[O-].[Na+]",
+    "pubchem": 516892,
+    "inchikey": "UIIMBOGNXHQVGW-UHFFFAOYSA-M"
   },
   {
     "chent": "Spinetoram J",

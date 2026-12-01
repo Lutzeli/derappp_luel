@@ -3467,3 +3467,46 @@ Common name Tefluthrin-(1S,3S) is not known at the BCPC compendium, trying PubCh
 Querying PubChem for smiles CC1(C)[C@H](\C=C(/Cl)C(F)(F)F)[C@@H]1C(=O)OCc1c(F)c(F)c(C)c(F)c1F ...
 Get chemical information from RDKit using user SMILES
 CC1(C)[C@H](\C=C(/Cl)C(F)(F)F)[C@@H]1C(=O)OCc1c(F)c(F)c(C)c(F)c1F
+
+chent Fluazifop
+Fluazifop | TRUE | NA | NA | NA | NA
+Querying BCPC for Fluazifop ...
+Querying PubChem for inchikey YUVKUEAFAVKILW-UHFFFAOYSA-N ...
+Get chemical information from RDKit using PubChem SMILES
+CC(C(=O)O)OC1=CC=C(C=C1)OC2=NC=C(C=C2)C(F)(F)F
+
+chent Haloxyfop
+Haloxyfop | TRUE | NA | NA | NA | NA
+Querying BCPC for Haloxyfop ...
+Querying PubChem for inchikey GOCUAJYOYBLQRH-UHFFFAOYSA-N ...
+Get chemical information from RDKit using PubChem SMILES
+CC(C(=O)O)OC1=CC=C(C=C1)OC2=C(C=C(C=N2)C(F)(F)F)Cl
+
+chent Sodium bicarbonate
+Sodium bicarbonate | TRUE | NA | C(=O)(O)[O-].[Na+] | PubChem | NA
+Querying BCPC for Sodium bicarbonate ...
+Common name Sodium bicarbonate is not known at the BCPC compendium, trying PubChem
+Querying PubChem for smiles C(=O)(O)[O-].[Na+] ...
+Get chemical information from RDKit using user SMILES
+C(=O)(O)[O-].[Na+]
+
+chent Fluazifop-P
+Fluazifop-P | TRUE | NA | NA | NA | NA
+Querying BCPC for Fluazifop-P ...
+Querying PubChem for inchikey YUVKUEAFAVKILW-SECBINFHSA-N ...
+Get chemical information from RDKit using PubChem SMILES
+C[C@H](C(=O)O)OC1=CC=C(C=C1)OC2=NC=C(C=C2)C(F)(F)F
+
+chent Fluazifop-butyl
+Fluazifop-butyl | TRUE | NA | NA | NA | NA
+Querying BCPC for Fluazifop-butyl ...
+Querying PubChem for inchikey VAIZTNZGPYBOGF-UHFFFAOYSA-N ...
+Get chemical information from RDKit using PubChem SMILES
+CCCCOC(=O)C(C)OC1=CC=C(C=C1)OC2=NC=C(C=C2)C(F)(F)F
+
+chent Haloxyfop-P
+Haloxyfop-P | TRUE | NA | NA | NA | NA
+Querying BCPC for Haloxyfop-P ...
+Querying PubChem for inchikey GOCUAJYOYBLQRH-MRVPVSSYSA-N ...
+Get chemical information from RDKit using PubChem SMILES
+C[C@H](C(=O)O)OC1=CC=C(C=C1)OC2=C(C=C(C=N2)C(F)(F)F)Cl
